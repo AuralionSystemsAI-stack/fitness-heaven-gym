@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Heaven Gym & Sports</title>
+    <style>
+        :root {
+            --primary-red: #D32F2F;
+            --dark-bg: #111111;
+            --light-bg: #f4f4f4;
+            --text-white: #ffffff;
+            --text-dark: #333333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+        body { line-height: 1.6; color: var(--text-dark); }
+
+        /* HEADER */
+        header {
+            background: var(--dark-bg);
+            color: var(--text-white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary-red);
+        }
+        .logo-text { font-size: 1.5rem; font-weight: bold; text-transform: uppercase; }
+        .logo-text span { color: var(--primary-red); }
+        
+        /* HERO */
+        .hero {
+            background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        .hero h1 { font-size: 2.5rem; text-transform: uppercase; margin-bottom: 10px; }
+        .btn { background: var(--primary-red); color: white; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 20px;}
+
+        /* SECTIONS */
+        section { padding: 3rem 5%; }
+        .section-title { text-align: center; font-size: 2rem; margin-bottom: 2rem; text-transform: uppercase; }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+        .gallery-item img { width: 100%; height: 250px; object-fit: cover; border-radius: 5px; }
+
+        footer { background: var(--dark-bg); color: white; text-align: center; padding: 1.5rem; }
+
+        /* HIDE NAV ON MOBILE FOR SIMPLICITY */
+        @media (max-width: 600px) { nav { display: none; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-text">Fitness <span>Heaven</span></div>
+    </header>
+
+    <section class="hero">
+        <h1>Forge Your Best Self</h1>
+        <p>Premium Equipment. Serious Atmosphere.</p>
+        <a href="#" class="btn">Join Now</a>
+    </section>
+
+    <section>
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1540497077202-7c8a33801524?auto=format&fit=crop&w=800&q=80" alt="Gym Weights">
+                <p style="text-align:center">Free Weights Zone</p>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1637666062717-1c6bcfa4a4df?auto=format&fit=crop&w=800&q=80" alt="Machines">
+                <p style="text-align:center">Advanced Machinery</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Fitness Heaven. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
